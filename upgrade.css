@@ -1,0 +1,626 @@
+/* =====================================================================
+   TRỌ MANAGER — GIAO DIỆN NÂNG CẤP CHO NHIỀU DỮ LIỆU + LỊCH BOOKING
+   ===================================================================== */
+
+:root {
+  --sidebar-w: 236px;
+  --sidebar-w-col: 70px;
+}
+
+/* Nền trang cho menu Lịch */
+body.page-calendar { --hue: 155deg; }
+
+/* Mở rộng chiều rộng nội dung cho màn hình lớn / bảng nhiều dữ liệu */
+main { padding: 14px 20px 88px; }
+.inner { max-width: 1460px; margin: 0 auto; }
+
+/* Bổ sung utility spacing nhỏ gọn cho giao diện mật độ cao */
+.gap-1 { gap: 4px; }
+.gap-1\.5 { gap: 6px; }
+.p-2 { padding: 8px; }
+.p-2\.5 { padding: 10px; }
+.p-3 { padding: 12px; }
+.p-3\.5 { padding: 14px; }
+.px-1 { padding-left: 4px; padding-right: 4px; }
+.pt-1 { padding-top: 4px; }
+.pt-2 { padding-top: 8px; }
+.mb-1 { margin-bottom: 4px; }
+.mb-1\.5 { margin-bottom: 6px; }
+.mt-1 { margin-top: 4px; }
+.text-base { font-size: 15px; }
+
+/* ===== Sidebar nâng cấp: có thể thu gọn + thẻ trạng thái đồng bộ ===== */
+aside {
+  width: var(--sidebar-w);
+  transition: width .24s var(--ease);
+}
+aside .logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 16px 14px 14px;
+}
+.sidebar-toggle {
+  width: 28px; height: 28px; border-radius: 8px;
+  color: #94a3b8; background: rgba(255,255,255,.06);
+  display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0; transition: .18s;
+}
+.sidebar-toggle:hover { background: rgba(255,255,255,.14); color: #fff; }
+aside nav { overflow-y: auto; padding: 10px 8px; gap: 3px; }
+aside nav button { padding: 9px 12px; gap: 10px; font-size: 13px; }
+aside nav button .nav-ico { font-size: 15px; width: 20px; text-align: center; flex-shrink: 0; }
+aside nav button .nav-lbl { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+aside nav button .nav-badge {
+  font-size: 10px; font-weight: 800; padding: 1px 6px; border-radius: 99px;
+  background: rgba(251,146,60,.22); color: #fdba74;
+}
+aside nav button.active .nav-badge { background: rgba(255,255,255,.22); color: #fff; }
+
+.sb-live-card {
+  margin: 8px 10px 12px;
+  padding: 10px 11px;
+  border-radius: 12px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.1);
+  cursor: pointer;
+  transition: background .2s, border-color .2s;
+}
+.sb-live-card:hover { background: rgba(255,255,255,.11); border-color: rgba(255,255,255,.2); }
+
+.sb-dot {
+  width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+  box-shadow: 0 0 0 2px rgba(255,255,255,.18);
+}
+.sb-dot.pulse { animation: sbPulse 1.2s ease-in-out infinite; }
+@keyframes sbPulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.4); opacity: .55; } }
+
+/* Trạng thái thu gọn sidebar (desktop) */
+@media (min-width: 769px) {
+  aside.collapsed { width: var(--sidebar-w-col); }
+  aside.collapsed .logo-text,
+  aside.collapsed .nav-lbl,
+  aside.collapsed .nav-badge,
+  aside.collapsed .sb-live-card { display: none; }
+  aside.collapsed .logo { justify-content: center; padding: 14px 8px; }
+  aside.collapsed nav button { justify-content: center; padding: 10px; }
+  aside.collapsed nav button:hover { transform: none; }
+}
+
+/* ===== Thanh công cụ nhanh phía trên (Top Smart Bar) ===== */
+.topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; flex-wrap: wrap;
+  padding: 8px 14px; margin-bottom: 14px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.72);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 4px 18px rgba(31,41,90,.07);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  position: sticky; top: 0; z-index: 35;
+}
+.cmd-trigger {
+  display: flex; align-items: center; gap: 8px;
+  flex: 1; min-width: 210px; max-width: 390px;
+  padding: 7px 12px; border-radius: 10px;
+  background: rgba(241,245,249,.85);
+  border: 1px solid rgba(203,213,225,.85);
+  color: #64748b; font-size: 12.5px; text-align: left;
+  transition: .18s;
+}
+.cmd-trigger:hover { background: #fff; border-color: #818cf8; color: #334155; }
+.cmd-kbd {
+  margin-left: auto; font-size: 10.5px; font-weight: 700;
+  padding: 1px 6px; border-radius: 5px;
+  background: #fff; border: 1px solid #cbd5e1; color: #475569;
+}
+.topbar-sync-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 6px 11px; border-radius: 99px;
+  background: rgba(248,250,252,.9); border: 1px solid rgba(203,213,225,.9);
+  font-size: 12px; font-weight: 600; color: #334155;
+  transition: .18s;
+}
+.topbar-sync-btn:hover { background: #fff; border-color: #6366f1; }
+.topbar-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+/* KPI 4 cột gọn gàng trên desktop */
+.kpi-grid.kpi-4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1024px) { .kpi-grid.kpi-4 { grid-template-columns: repeat(2, 1fr); } }
+
+/* Segmented controls & Filter pills */
+.seg-ctrl {
+  display: inline-flex; gap: 3px; padding: 3px;
+  background: rgba(241,245,249,.92); border: 1px solid rgba(203,213,225,.9);
+  border-radius: 10px;
+}
+.seg-ctrl button {
+  padding: 5px 11px; border-radius: 7px; font-size: 12px; font-weight: 600;
+  color: #64748b; transition: .18s; white-space: nowrap;
+}
+.seg-ctrl button:hover { color: #1e293b; }
+.seg-ctrl button.active {
+  background: #fff; color: #4338ca;
+  box-shadow: 0 2px 6px rgba(15,23,42,.08);
+}
+.seg-ctrl.seg-sm button { padding: 4px 9px; font-size: 11.5px; }
+
+.filter-pills { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.pill {
+  padding: 5px 11px; border-radius: 99px; font-size: 12px; font-weight: 600;
+  background: rgba(241,245,249,.85); color: #475569;
+  border: 1px solid rgba(203,213,225,.8); transition: .16s;
+}
+.pill:hover { background: #fff; border-color: #94a3b8; }
+.pill.active {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #fff; border-color: transparent;
+  box-shadow: 0 2px 8px rgba(99,102,241,.28);
+}
+
+/* Search Box */
+.search-box { position: relative; display: flex; align-items: center; }
+.search-box .search-ico { position: absolute; left: 10px; font-size: 13px; color: #94a3b8; pointer-events: none; }
+.search-box input { padding-left: 31px; padding-right: 28px; font-size: 13px; }
+.search-box .search-clear {
+  position: absolute; right: 7px; width: 20px; height: 20px; border-radius: 50%;
+  color: #64748b; font-size: 11px; display: flex; align-items: center; justify-content: center;
+}
+.search-box .search-clear:hover { background: #e2e8f0; color: #0f172a; }
+
+/* Chế độ mật độ GỌN (Compact Density) cho nhiều dữ liệu */
+body.density-compact .tbl th { padding: 8px 10px; font-size: 12px; }
+body.density-compact .tbl td { padding: 6px 10px; font-size: 12.5px; }
+body.density-compact .kpi { min-height: 66px; padding: 9px 11px; }
+body.density-compact .kpi .value { font-size: 16px; }
+body.density-compact .room-card { padding: 10px; min-height: 78px; }
+body.density-compact .cal-room-cell { padding: 5px 8px; }
+body.density-compact .cal-bar-track { min-height: 36px; }
+
+/* ===== Sơ đồ phòng nâng cấp (hiển thị nhiều thông tin thông minh) ===== */
+.floor-grid-rich {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+  gap: 10px;
+}
+.room-card-rich {
+  padding: 11px 12px; border-radius: 13px; border: 1.5px solid;
+  cursor: pointer; text-align: left;
+  transition: transform .2s var(--ease), box-shadow .22s var(--ease);
+  display: flex; flex-direction: column; gap: 5px;
+  backdrop-filter: blur(10px); position: relative;
+}
+.room-card-rich:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15,23,42,.12); }
+.room-card-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.room-card-rich .rname { font-size: 16px; font-weight: 800; line-height: 1.1; }
+.room-card-rich .rstatus { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 99px; background: rgba(255,255,255,.78); }
+.room-card-guest { font-size: 12px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #1e293b; }
+.room-card-foot { display: flex; align-items: center; justify-content: space-between; font-size: 11px; opacity: .88; margin-top: 2px; }
+.room-mini-tag { font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 6px; }
+.rmt-paid { background: #dcfce7; color: #15803d; }
+.rmt-unpaid { background: #ffedd5; color: #c2410c; }
+.rmt-exp { background: #fee2e2; color: #b91c1c; }
+
+/* ===== LỊCH BOOKING KHÁCH SẠN (HOTEL CALENDAR MATRIX) ===== */
+.cal-mini-sel { width: auto !important; padding: 5px 8px !important; font-size: 12.5px !important; }
+.cal-scroll {
+  max-height: calc(100vh - 300px);
+  min-height: 340px;
+  overflow: auto;
+  position: relative;
+}
+.cal-tbl {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 12.5px;
+}
+.cal-tbl th, .cal-tbl td {
+  border-right: 1px solid rgba(203,213,225,.75);
+  border-bottom: 1px solid rgba(203,213,225,.75);
+}
+.cal-tbl thead th {
+  position: sticky; top: 0; z-index: 20;
+  background: #f1f5f9;
+  color: #334155;
+  padding: 9px 10px;
+  text-align: center;
+  border-bottom: 2px solid #cbd5e1;
+}
+.cal-tbl thead th.is-now { background: #eef2ff; color: #3730a3; border-bottom-color: #6366f1; }
+.cal-tbl .cal-sticky-left {
+  position: sticky; left: 0; z-index: 15;
+  background: #fff;
+  min-width: 224px; max-width: 250px;
+  border-right: 2px solid #cbd5e1;
+}
+.cal-tbl thead .cal-corner {
+  z-index: 30; background: #e2e8f0; text-align: left;
+  font-weight: 800; font-size: 12px; color: #1e293b;
+}
+.cal-m-th { min-width: 164px; }
+.cal-m-title { font-size: 13.5px; font-weight: 800; letter-spacing: .01em; }
+.cal-m-sub { font-size: 10.5px; font-weight: 600; color: #64748b; margin-top: 2px; }
+.cal-now-dot { color: #4f46e5; font-size: 10px; vertical-align: middle; }
+.cal-total-th { min-width: 118px; background: #eef2ff !important; color: #3730a3 !important; font-weight: 800; }
+
+.cal-room-cell { padding: 7px 10px; vertical-align: middle; background: rgba(255,255,255,.96) !important; }
+.cal-room-row-hd { display: flex; align-items: center; gap: 8px; }
+.cal-room-code {
+  min-width: 44px; padding: 4px 7px; border-radius: 8px; border: 1.5px solid;
+  font-weight: 800; font-size: 12px; text-align: center; flex-shrink: 0;
+  transition: transform .15s;
+}
+.cal-room-code:hover { transform: scale(1.06); }
+.cal-room-meta { min-width: 0; flex: 1; }
+.cal-guest-name { font-weight: 700; color: #0f172a; font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cal-room-price { font-size: 10.5px; color: #64748b; }
+.cal-extra-badge {
+  display: inline-block; padding: 0 5px; border-radius: 99px;
+  background: #e0e7ff; color: #4338ca; font-size: 10px; font-weight: 800;
+}
+.cal-add-mini {
+  width: 24px; height: 24px; border-radius: 7px;
+  color: #64748b; background: #f1f5f9; font-weight: 800; font-size: 14px;
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  opacity: .55; transition: .15s;
+}
+.cal-tbl tbody tr:hover .cal-add-mini { opacity: 1; }
+.cal-add-mini:hover { background: #4f46e5; color: #fff; }
+
+.cal-cell { padding: 4px; vertical-align: middle; background: rgba(255,255,255,.72); position: relative; }
+.cal-cell.is-now { background: rgba(238,242,255,.45); }
+.cal-empty-cell { cursor: pointer; text-align: center; transition: background .15s; }
+.cal-empty-cell:hover { background: rgba(224,231,255,.55); }
+.cal-empty-plus { opacity: 0; font-size: 11px; font-weight: 700; color: #4f46e5; transition: opacity .15s; }
+.cal-empty-cell:hover .cal-empty-plus { opacity: 1; }
+
+.cal-cell-stack { display: flex; flex-direction: column; gap: 3px; }
+.cal-bar-track {
+  position: relative; min-height: 42px; border-radius: 8px;
+  background: rgba(241,245,249,.85);
+  background-image: linear-gradient(90deg, transparent 33.1%, rgba(148,163,184,.25) 33.3%, transparent 33.5%, transparent 66.4%, rgba(148,163,184,.25) 66.6%, transparent 66.8%);
+  border: 1px solid rgba(203,213,225,.85);
+  overflow: hidden; cursor: pointer;
+  transition: transform .15s var(--ease), box-shadow .18s;
+}
+.cal-bar-track:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(15,23,42,.13); z-index: 3; }
+.cal-bar-fill {
+  position: absolute; top: 0; bottom: 0; border-radius: 6px;
+  transition: width .25s var(--ease);
+}
+.bk-staying  { background: linear-gradient(135deg, rgba(16,185,129,.26), rgba(5,150,105,.36)); border-left: 3.5px solid #059669; }
+.bk-partial  { background: linear-gradient(135deg, rgba(245,158,11,.30), rgba(234,88,12,.38)); border-left: 3.5px solid #ea580c; }
+.bk-booked   { background: linear-gradient(135deg, rgba(59,130,246,.24), rgba(37,99,235,.34)); border-left: 3.5px solid #2563eb; }
+.bk-checkout { background: linear-gradient(135deg, rgba(249,115,22,.28), rgba(220,38,38,.30)); border-left: 3.5px solid #dc2626; }
+.bk-completed{ background: linear-gradient(135deg, rgba(148,163,184,.26), rgba(100,116,139,.34)); border-left: 3.5px solid #64748b; }
+
+.cal-bar-content {
+  position: relative; z-index: 2;
+  padding: 4px 7px;
+  display: flex; flex-direction: column; justify-content: center; gap: 1px;
+  min-height: 40px;
+}
+.cal-bar-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+.cal-bar-days { font-size: 10.5px; font-weight: 700; color: #1e293b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cal-bar-amt { font-size: 12px; font-weight: 900; color: #0f172a; line-height: 1.15; }
+.cal-bar-content.is-partial .cal-bar-amt { color: #9a3412; }
+.cal-bar-content.is-full .cal-bar-amt { color: #065f46; }
+.cal-paid-dot {
+  width: 15px; height: 15px; border-radius: 50%; flex-shrink: 0;
+  background: #16a34a; color: #fff; font-size: 9px; font-weight: 900;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+
+.cal-row-total {
+  text-align: right; padding: 7px 10px; font-weight: 800; color: #3730a3;
+  background: rgba(238,242,255,.45); white-space: nowrap;
+}
+.cal-tbl tfoot td {
+  position: sticky; bottom: 0; z-index: 18;
+  background: #f1f5f9; border-top: 2px solid #94a3b8;
+  padding: 9px 10px; font-weight: 800;
+}
+.cal-tbl tfoot .cal-foot-lbl { z-index: 25; background: #e2e8f0; color: #1e293b; }
+.cal-foot-val { text-align: center; color: #0f172a; }
+.cal-foot-sub { font-size: 10px; font-weight: 600; color: #ea580c; }
+.cal-foot-grand { text-align: right; background: #e0e7ff !important; color: #3730a3; font-size: 13.5px; white-space: nowrap; }
+
+.cal-legend { display: inline-block; width: 16px; height: 11px; border-radius: 3px; border: 1px solid rgba(15,23,42,.15); }
+
+/* Chế độ Lịch theo từng ngày (1..31) */
+.cal-d-th { min-width: 30px; padding: 5px 2px !important; font-size: 11px; }
+.cal-d-wd { font-size: 9px; font-weight: 600; color: #94a3b8; }
+.cal-d-th.is-wknd, .cal-d-empty.is-wknd { background: #fef2f2 !important; }
+.cal-d-th.is-today { background: #6366f1 !important; color: #fff !important; }
+.cal-d-th.is-today .cal-d-wd { color: #e0e7ff; }
+.cal-d-empty { min-width: 28px; height: 42px; cursor: pointer; background: rgba(255,255,255,.7); }
+.cal-d-empty:hover { background: #e0e7ff !important; }
+.cal-d-empty.is-today { background: rgba(99,102,241,.1) !important; }
+.cal-d-span { padding: 3px 2px; background: rgba(255,255,255,.75); }
+.cal-d-bar {
+  padding: 6px 8px; border-radius: 7px; cursor: pointer;
+  font-size: 11px; font-weight: 700; color: #0f172a;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.cal-d-bar:hover { filter: brightness(.95); }
+
+/* Bảng tính tiền live trong Modal Booking */
+.bk-calc-box {
+  background: rgba(248,250,252,.9); border: 1px solid #c7d2fe;
+  border-radius: 12px; padding: 12px;
+}
+.bk-calc-tbl th, .bk-calc-tbl td { padding: 6px 8px; font-size: 12px; }
+
+/* ===== Hóa đơn dạng Split Master-Detail (dễ quản lý 50-200 phòng) ===== */
+.inv-split {
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.inv-list-panel {
+  display: flex; flex-direction: column;
+  max-height: calc(100vh - 280px);
+  min-height: 400px;
+}
+.inv-list-scroll { overflow-y: auto; flex: 1; padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+.inv-room-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 9px 11px; border-radius: 11px;
+  border: 1px solid rgba(226,232,240,.9);
+  background: rgba(255,255,255,.78);
+  cursor: pointer; transition: .16s; text-align: left; width: 100%;
+}
+.inv-room-item:hover { background: #fff; border-color: #a5b4fc; transform: translateX(2px); }
+.inv-room-item.active {
+  background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+  border-color: #6366f1; box-shadow: 0 3px 12px rgba(99,102,241,.15);
+}
+.inv-room-item.paid { border-left: 3.5px solid #16a34a; }
+.inv-room-item.unpaid { border-left: 3.5px solid #f97316; }
+
+/* ===== Sơ đồ luồng đồng bộ trong Cài đặt ===== */
+.sync-flow-bar {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  padding: 12px; border-radius: 12px;
+  background: rgba(248,250,252,.85); border: 1px solid #e2e8f0;
+}
+.sync-flow-node {
+  flex: 1; min-width: 135px; padding: 8px 11px; border-radius: 10px;
+  background: #fff; border: 1px solid #cbd5e1;
+  display: flex; flex-direction: column; gap: 2px; font-size: 12px;
+}
+.sync-flow-node span { font-size: 11px; color: #64748b; }
+.sync-flow-node.accent { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+.sync-flow-node.sheet { background: #eff6ff; border-color: #93c5fd; color: #1e40af; }
+.sync-flow-arrow { font-weight: 800; color: #6366f1; font-size: 13px; text-align: center; }
+.sync-flow-arrow span { display: block; font-size: 10px; font-weight: 600; color: #64748b; }
+
+/* ===== Command Palette (Ctrl+K) ===== */
+.cmd-modal { max-width: 580px; overflow: hidden; }
+.cmd-input-wrap {
+  display: flex; align-items: center; gap: 10px;
+  padding: 14px 16px; border-bottom: 1px solid #e2e8f0; background: #fff;
+}
+.cmd-input-wrap input {
+  border: none; outline: none; flex: 1; font-size: 15px; background: transparent;
+}
+.cmd-results { max-height: 390px; overflow-y: auto; padding: 8px; }
+.cmd-group { font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: #94a3b8; padding: 8px 10px 4px; }
+.cmd-item {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 9px 12px; border-radius: 10px; text-align: left; font-size: 13px; color: #1e293b;
+  transition: background .12s;
+}
+.cmd-item:hover, .cmd-item.sel { background: #eef2ff; color: #3730a3; }
+.cmd-item-sub { font-size: 11.5px; color: #64748b; }
+
+/* ===== Điện nước: hiển thị tiêu thụ trực tiếp ===== */
+.util-usage-sub {
+  font-size: 10px; text-align: center; padding-bottom: 3px;
+  color: #64748b; font-weight: 600;
+}
+.util-usage-sub.neg { color: #dc2626; font-weight: 800; }
+
+/* Pagination bar */
+.pager-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px;
+  padding: 10px 14px; border-top: 1px solid rgba(226,232,240,.8);
+  background: rgba(248,250,252,.6); font-size: 12px; color: #475569;
+}
+
+/* ===== Responsive & Mobile-First Smoothness ===== */
+@media (max-width: 960px) {
+  .inv-split { grid-template-columns: 1fr; }
+  .inv-list-panel { max-height: 260px; min-height: auto; }
+}
+
+@media (max-width: 768px) {
+  html, body {
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Giảm nặng GPU trên điện thoại để cuộn 60fps mượt mà */
+  .bg-orbs { filter: blur(42px) saturate(130%) hue-rotate(var(--hue)); }
+  .bg-orbs span { animation: none !important; opacity: .38; }
+
+  #app {
+    flex-direction: column;
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+
+  /* Sửa lỗi width cố định của aside trên điện thoại → full 100% gọn gàng */
+  aside,
+  aside.collapsed {
+    width: 100% !important;
+    height: auto;
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+    box-shadow: 0 4px 16px rgba(15,23,42,.22);
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  aside .logo {
+    padding: 9px 14px 7px;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  aside .logo .logo-text {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    min-width: 0;
+  }
+  aside .logo h1 { font-size: 14px; white-space: nowrap; }
+  aside .logo p { font-size: 11px; margin-top: 0; opacity: .75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sidebar-toggle, .sb-live-card { display: none !important; }
+
+  /* Thanh menu ngang vuốt mượt kiểu app điện thoại */
+  aside nav {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    scroll-snap-type: x proximity;
+    padding: 7px 10px 9px !important;
+    gap: 6px !important;
+  }
+  aside nav::-webkit-scrollbar { display: none; }
+  aside nav button {
+    width: auto !important;
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+    white-space: nowrap;
+    padding: 7px 12px !important;
+    gap: 6px !important;
+    font-size: 12.5px !important;
+    border-radius: 99px !important;
+    background: rgba(255,255,255,.06);
+  }
+  aside nav button:hover { transform: none; }
+  aside nav button .nav-ico { width: auto; font-size: 14px; }
+  aside nav button .nav-lbl { flex: 0 1 auto; }
+  aside nav button.active { box-shadow: 0 3px 10px rgba(99,102,241,.45); }
+  aside nav button.active::before { display: none; }
+
+  /* Nội dung chính rộng rãi, chừa khoảng an toàn cho nút micro nổi */
+  main {
+    padding: 10px 10px calc(86px + env(safe-area-inset-bottom, 0px)) !important;
+    overflow: visible;
+  }
+
+  /* Thanh Topbar gọn 2 dòng nhẹ trên điện thoại */
+  .topbar {
+    position: static;
+    padding: 8px 10px;
+    gap: 7px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+  }
+  .cmd-trigger {
+    min-width: 0;
+    max-width: none;
+    flex: 1 1 100%;
+    padding: 8px 11px;
+    font-size: 13px;
+  }
+  .cmd-kbd { display: none; }
+  .topbar-right {
+    width: 100%;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .topbar-right .btn-sm { padding: 6px 10px; font-size: 12px; }
+  .topbar-sync-btn {
+    padding: 5px 9px;
+    font-size: 11.5px;
+    max-width: 56%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  #btn-density-toggle { display: none; }
+
+  /* Header trang & KPI gọn gàng */
+  .page-header { margin-bottom: 10px; gap: 8px; }
+  .section-title { font-size: 16px; }
+  .section-title-dark { padding: 8px 12px; font-size: 15px; }
+  .kpi-grid, .kpi-grid.kpi-4 { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .kpi { padding: 10px; min-height: 70px; }
+  .kpi .label { font-size: 10.5px; }
+  .kpi .value { font-size: 15px; }
+  .card.p-6, .card.p-5 { padding: 14px; }
+
+  /* Lọc & tìm kiếm dễ bấm bằng ngón tay */
+  .search-box { flex: 1 1 100% !important; min-width: 100% !important; max-width: 100% !important; width: 100% !important; }
+  .filter-pills {
+    flex: 1 1 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    max-width: 100%;
+    padding-bottom: 2px;
+  }
+  .filter-pills::-webkit-scrollbar { display: none; }
+  .pill { flex: 0 0 auto; padding: 6px 11px; }
+  .seg-ctrl { max-width: 100%; overflow-x: auto; }
+
+  /* Phòng & Sơ đồ */
+  .floor-grid-rich { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .room-card-rich { padding: 10px; }
+  .room-card-rich .rname { font-size: 15px; }
+
+  /* Lịch Booking mượt trên điện thoại */
+  .cal-scroll {
+    max-height: 66vh;
+    min-height: 280px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .cal-tbl .cal-sticky-left { min-width: 126px; max-width: 140px; }
+  .cal-room-cell { padding: 6px 6px; }
+  .cal-room-row-hd { gap: 5px; }
+  .cal-room-code { min-width: 34px; padding: 3px 5px; font-size: 11px; }
+  .cal-guest-name { font-size: 11.5px; }
+  .cal-room-price { font-size: 10px; }
+  .cal-add-mini { display: none; }
+  .cal-m-th { min-width: 132px; }
+  .cal-bar-amt { font-size: 11.5px; }
+
+  /* Bảng dữ liệu & Điện nước vuốt ngang mượt */
+  .overflow-x-auto, .util-scroll { -webkit-overflow-scrolling: touch; }
+  .tbl th, .tbl td { padding: 8px 10px; font-size: 12.5px; }
+
+  /* Sơ đồ luồng đồng bộ trong Cài đặt */
+  .sync-flow-bar { flex-direction: column; align-items: stretch; gap: 6px; }
+  .sync-flow-arrow { transform: none; font-size: 12px; }
+
+  /* Modal & input tránh tự phóng to trên iOS Safari */
+  .overlay { padding: 8px; align-items: flex-end; }
+  .modal { max-height: 92dvh; border-radius: 18px 18px 14px 14px; }
+  .modal-hd { padding: 13px 15px; }
+  .modal-bd { padding: 14px 15px; }
+  .modal-ft { padding: 12px 15px; flex-wrap: wrap; }
+  .form-control { font-size: 16px; padding: 9px 10px; }
+  .cal-mini-sel { font-size: 13px !important; padding: 6px 8px !important; }
+
+  /* Nút micro trợ lý gọn hơn trên điện thoại */
+  .va-fab { width: 48px; height: 48px; right: 12px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
+  .va-panel { right: 8px; bottom: calc(70px + env(safe-area-inset-bottom, 0px)); width: calc(100vw - 16px); height: min(460px, 70dvh); }
+}
+
+@media (max-width: 400px) {
+  aside nav button { padding: 6px 10px !important; font-size: 12px !important; }
+  .kpi .value { font-size: 14px; }
+}
