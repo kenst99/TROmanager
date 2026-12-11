@@ -1,0 +1,3130 @@
+{
+  "exportedAt": "2026-12-09T13:33:33.210809",
+  "version": "2.0",
+  "rooms": [
+    {
+      "id": "a1",
+      "name": "A1",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a1",
+      "price": "3000000",
+      "deposit": "3000000",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "assets": [
+        "Máy lọc nước",
+        "Máy nước nóng",
+        "Máy lạnh",
+        "Máy giặt"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a2",
+      "name": "A2",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a2",
+      "price": "3300000",
+      "deposit": "3300000",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy lọc nước",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a3",
+      "name": "A3",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a3",
+      "price": "2500000",
+      "deposit": "2500000",
+      "startDate": "2026-07-01",
+      "endDate": "2027-07-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy lọc nước",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a4",
+      "name": "A4",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a4",
+      "price": "2400000",
+      "deposit": "2400000",
+      "startDate": "2026-02-01",
+      "endDate": "2027-02-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy lọc nước",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a5",
+      "name": "A5",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a5",
+      "price": "2700000",
+      "deposit": "2700000",
+      "startDate": "2026-04-01",
+      "endDate": "2027-04-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy lọc nước",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a6",
+      "name": "A6",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a6",
+      "price": "3000000",
+      "deposit": "3000000",
+      "startDate": "2026-07-01",
+      "endDate": "2027-07-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy lọc nước",
+        "Máy giặt",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a7",
+      "name": "A7",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a7",
+      "price": "2500000",
+      "deposit": "2500000",
+      "startDate": "2026-12-01",
+      "endDate": "2027-12-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a8",
+      "name": "A8",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a8",
+      "price": "2300000",
+      "deposit": "2300000",
+      "startDate": "2026-09-07",
+      "endDate": "2027-09-07",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a9",
+      "name": "A9",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a9",
+      "price": "2500000",
+      "deposit": "2500000",
+      "startDate": "2026-11-30",
+      "endDate": "2027-11-30",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy lọc nước"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a10",
+      "name": "A10",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a10",
+      "price": "2400000",
+      "deposit": "2400000",
+      "startDate": "2026-03-01",
+      "endDate": "2027-03-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy lọc nước",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a11",
+      "name": "A11",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a11",
+      "price": "2400000",
+      "deposit": "2400000",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy lọc nước",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a12",
+      "name": "A12",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a12",
+      "price": "2700000",
+      "deposit": "2700000",
+      "startDate": "2025-12-01",
+      "endDate": "2026-12-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy lọc nước",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "a13",
+      "name": "A13",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "c_a13",
+      "price": "2500000",
+      "deposit": "2500000",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "b1",
+      "name": "B1",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b1",
+      "price": "3000000",
+      "deposit": "3000000",
+      "startDate": "2025-10-01",
+      "endDate": "2027-10-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "b2",
+      "name": "B2",
+      "floor": 2,
+      "status": "Trống",
+      "customerId": "",
+      "price": "2800000",
+      "deposit": "0",
+      "startDate": "",
+      "endDate": "",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "b3",
+      "name": "B3",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b3",
+      "price": "2500000",
+      "deposit": "2500000",
+      "startDate": "2025-10-01",
+      "endDate": "2027-10-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng"
+      ],
+      "otherFees": [
+        {
+          "name": "Nước lọc",
+          "amount": "50000"
+        }
+      ]
+    },
+    {
+      "id": "b4",
+      "name": "B4",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b4",
+      "price": "2500000",
+      "deposit": "2300000",
+      "startDate": "2026-03-01",
+      "endDate": "2027-03-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng"
+      ],
+      "otherFees": [
+        {
+          "name": "Nước lọc",
+          "amount": "50000"
+        }
+      ]
+    },
+    {
+      "id": "b5",
+      "name": "B5",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b5",
+      "price": "2300000",
+      "deposit": "2300000",
+      "startDate": "2026-02-01",
+      "endDate": "2027-02-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng"
+      ],
+      "otherFees": [
+        {
+          "name": "Nước lọc",
+          "amount": "50000"
+        }
+      ]
+    },
+    {
+      "id": "b6",
+      "name": "B6",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b6",
+      "price": "2600000",
+      "deposit": "2600000",
+      "startDate": "2026-04-30",
+      "endDate": "2027-04-30",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy giặt"
+      ],
+      "otherFees": [
+        {
+          "name": "Nước lọc",
+          "amount": "50000"
+        }
+      ]
+    },
+    {
+      "id": "b7",
+      "name": "B7",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b7",
+      "price": "3000000",
+      "deposit": "3000000",
+      "startDate": "2026-10-13",
+      "endDate": "2027-10-13",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "b8",
+      "name": "B8",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b8",
+      "price": "2900000",
+      "deposit": "1000000",
+      "startDate": "2026-12-05",
+      "endDate": "2027-12-05",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "b9",
+      "name": "B9",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b9",
+      "price": "2700000",
+      "deposit": "2700000",
+      "startDate": "2025-11-01",
+      "endDate": "2027-11-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "b10",
+      "name": "B10",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b10",
+      "price": "2500000",
+      "deposit": "2500000",
+      "startDate": "2025-10-01",
+      "endDate": "2027-10-25",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng"
+      ],
+      "otherFees": [
+        {
+          "name": "Nước lọc",
+          "amount": "50000"
+        }
+      ]
+    },
+    {
+      "id": "b11",
+      "name": "B11",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b11",
+      "price": "2400000",
+      "deposit": "2400000",
+      "startDate": "2026-04-09",
+      "endDate": "2027-04-09",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng"
+      ],
+      "otherFees": [
+        {
+          "name": "Nước lọc",
+          "amount": "50000"
+        }
+      ]
+    },
+    {
+      "id": "b12",
+      "name": "B12",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b12",
+      "price": "2700000",
+      "deposit": "2700000",
+      "startDate": "2026-12-05",
+      "endDate": "2027-12-05",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy giặt",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "b13",
+      "name": "B13",
+      "floor": 2,
+      "status": "Đang thuê",
+      "customerId": "c_b13",
+      "price": "2800000",
+      "deposit": "3000000",
+      "startDate": "2026-03-01",
+      "endDate": "2027-03-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "c1",
+      "name": "C1",
+      "floor": 3,
+      "status": "Đang thuê",
+      "customerId": "c_c1",
+      "price": "2500000",
+      "deposit": "2500000",
+      "startDate": "2026-11-02",
+      "endDate": "2027-11-02",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "c2",
+      "name": "C2",
+      "floor": 3,
+      "status": "Đang thuê",
+      "customerId": "c_c2",
+      "price": "2500000",
+      "deposit": "2500000",
+      "startDate": "2026-11-25",
+      "endDate": "2027-11-25",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "c3",
+      "name": "C3",
+      "floor": 3,
+      "status": "Đang thuê",
+      "customerId": "c_c3",
+      "price": "2200000",
+      "deposit": "2200000",
+      "startDate": "2026-11-02",
+      "endDate": "2027-11-02",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng"
+      ],
+      "otherFees": [
+        {
+          "name": "Nước lọc",
+          "amount": "50000"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "name": "C4",
+      "floor": 3,
+      "status": "Đang thuê",
+      "customerId": "c_c4",
+      "price": "2400000",
+      "deposit": "2400000",
+      "startDate": "2026-06-01",
+      "endDate": "2027-06-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": [
+        {
+          "name": "Nước lọc",
+          "amount": "50000"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "name": "C5",
+      "floor": 3,
+      "status": "Đang thuê",
+      "customerId": "c_c5",
+      "price": "2200000",
+      "deposit": "2000000",
+      "startDate": "2025-09-27",
+      "endDate": "2026-09-27",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng"
+      ],
+      "otherFees": [
+        {
+          "name": "Nước lọc",
+          "amount": "50000"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "name": "C6",
+      "floor": 3,
+      "status": "Đang thuê",
+      "customerId": "c_c6",
+      "price": "3000000",
+      "deposit": "3000000",
+      "startDate": "2026-08-01",
+      "endDate": "2027-08-01",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Tủ lạnh"
+      ],
+      "otherFees": []
+    },
+    {
+      "id": "ql",
+      "name": "Phòng QL",
+      "floor": 1,
+      "status": "Đang thuê",
+      "customerId": "",
+      "price": "3000000",
+      "deposit": "0",
+      "startDate": "",
+      "endDate": "",
+      "assets": [
+        "Máy lạnh",
+        "Máy nước nóng",
+        "Máy lọc nước"
+      ],
+      "otherFees": []
+    }
+  ],
+  "customers": [
+    {
+      "id": "c_a1",
+      "name": "Mai Xuân Đoài",
+      "phone": "",
+      "cccd": "096076012774",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2022-02-26",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Tân thành Cà Mau",
+      "note": "2 người · 2 xe · MK khóa: 010101"
+    },
+    {
+      "id": "c_a2",
+      "name": "Huỳnh Bảo Ngọc",
+      "phone": "0917621454",
+      "cccd": "084308003070",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2023-03-03",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Khóm Bến Chuối, Phường 1, TX. Duyên Hải, Trà Vinh",
+      "note": "2 người · 2 xe · MK khóa: 014802"
+    },
+    {
+      "id": "c_a3",
+      "name": "Phạm Thị Ngọc Duy",
+      "phone": "0868647648",
+      "cccd": "084306007052",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2021-12-16",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Long Vĩnh, Duyên Hải , Trà Vinh",
+      "note": "1 người · 1 xe · MK khóa: 013603"
+    },
+    {
+      "id": "c_a4",
+      "name": "Nguyễn Tuấn Huy",
+      "phone": "",
+      "cccd": "089203004631",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2022-06-14",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Ấp Bình Hòa 2, Mỹ Khánh, Long Xuyên, An Giang",
+      "note": "2 người · 2 xe · MK khóa: 013904"
+    },
+    {
+      "id": "c_a5",
+      "name": "Phạm Hoàng Thiện",
+      "phone": "0943987794",
+      "cccd": "096099003960",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "",
+      "issuePlace": "",
+      "school": "",
+      "address": "",
+      "note": "2 người · 2 xe · MK khóa: 011405"
+    },
+    {
+      "id": "c_a6",
+      "name": "Võ Tuấn Khang",
+      "phone": "0788312443",
+      "cccd": "092208004098",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2023-02-21",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Trung kiên, thốt nốt, cần thơ",
+      "note": "2 người · 2 xe · MK khóa: 019306"
+    },
+    {
+      "id": "c_a7",
+      "name": "Kim Thạch Ánh Nguyệt",
+      "phone": "0333586462",
+      "cccd": "084306002826",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2021-04-26",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Mỹ chánh, châu thành, trà vinh",
+      "note": "1 người · 1 xe · MK khóa: 016407"
+    },
+    {
+      "id": "c_a8",
+      "name": "Nguyễn Bích Trâm",
+      "phone": "0787909530",
+      "cccd": "087307012880",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2021-05-29",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Phong mỹ cao lãnh đồng tháp",
+      "note": "2 người · 2 xe · MK khóa: 010108"
+    },
+    {
+      "id": "c_a9",
+      "name": "Lâm Ngọc Như",
+      "phone": "0336128184",
+      "cccd": "084308007105",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2023-04-24",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Số Nhà 70, Ấp Nhứt A, Mỹ Long Bắc, Cầu Ngang, Trà Vinh",
+      "note": "2 người · 2 xe · MK khóa: 011909"
+    },
+    {
+      "id": "c_a10",
+      "name": "Lý Tuyết Anh",
+      "phone": "",
+      "cccd": "094306011508",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2024-02-27",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "",
+      "note": "1 người · 1 xe · MK khóa: 017710"
+    },
+    {
+      "id": "c_a11",
+      "name": "Nguyễn Thị Ngọc Trâm",
+      "phone": "0764457996",
+      "cccd": "089303006935",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2021-08-13",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "",
+      "note": "2 người · 2 xe · MK khóa: 011111"
+    },
+    {
+      "id": "c_a12",
+      "name": "Triệu Thành Tâm",
+      "phone": "0352696450",
+      "cccd": "094201006668",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2022-09-23",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "",
+      "note": "2 người · 2 xe · MK khóa: 011912"
+    },
+    {
+      "id": "c_a13",
+      "name": "Lê Kim Quyên",
+      "phone": "",
+      "cccd": "093308007043",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "",
+      "issuePlace": "",
+      "school": "",
+      "address": "",
+      "note": "2 người · 2 xe · MK khóa: 019113"
+    },
+    {
+      "id": "c_b1",
+      "name": "Nguyễn Duy Nhất",
+      "phone": "",
+      "cccd": "091205002443",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "",
+      "issuePlace": "",
+      "school": "",
+      "address": "",
+      "note": "2 người · 2 xe · MK khóa: 028201"
+    },
+    {
+      "id": "c_b2",
+      "name": "Phan Nguyễn Thanh Long",
+      "phone": "0972874315",
+      "cccd": "091204001888",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2021-04-25",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "",
+      "note": "1 người · 1 xe · MK khóa: 021002"
+    },
+    {
+      "id": "c_b3",
+      "name": "Trần Hữu Danh",
+      "phone": "0944572502",
+      "cccd": "096205007073",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2021-12-07",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "",
+      "note": "2 người · 2 xe · MK khóa: 020703"
+    },
+    {
+      "id": "c_b4",
+      "name": "Hà Khánh Băng",
+      "phone": "0946336393",
+      "cccd": "096307013242",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2022-05-04",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "",
+      "note": "17/1 đã cọc 1m , còn 1m3 bổ sung 10/2 · 1 người · 1 xe · MK khóa: 025504"
+    },
+    {
+      "id": "c_b5",
+      "name": "Huỳnh Khánh Băng",
+      "phone": "0868355377",
+      "cccd": "096307005967",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2022-05-01",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "",
+      "note": "2 người · 2 xe · MK khóa: 026805"
+    },
+    {
+      "id": "c_b6",
+      "name": "Hồ Hải Sơn",
+      "phone": "0384383830",
+      "cccd": "094206012877",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2021-05-13",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "",
+      "note": "2 người · 2 xe · MK khóa: 028006"
+    },
+    {
+      "id": "c_b7",
+      "name": "Lê Ngọc Trình",
+      "phone": "",
+      "cccd": "046203010804",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "",
+      "issuePlace": "",
+      "school": "",
+      "address": "Phong sơn phong điền, thừa thiên huế",
+      "note": "1 người · 1 xe · MK khóa: 028907"
+    },
+    {
+      "id": "c_b8",
+      "name": "Phan Hiếu Thiên",
+      "phone": "0866487114",
+      "cccd": "092207006891",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "",
+      "issuePlace": "",
+      "school": "",
+      "address": "Thới Hoà C, Thới Xuân, Cờ Đỏ, Cần Thơ",
+      "note": "1 người · 1 xe · MK khóa: 021008"
+    },
+    {
+      "id": "c_b9",
+      "name": "Trương Nguyễn Công Minh",
+      "phone": "0842128666",
+      "cccd": "095205000787",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "",
+      "issuePlace": "",
+      "school": "",
+      "address": "",
+      "note": "2 người · 2 xe · MK khóa: 027309"
+    },
+    {
+      "id": "c_b10",
+      "name": "Trần Khánh Đăng",
+      "phone": "0779573737",
+      "cccd": "093207006608",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2024-04-08",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "",
+      "note": "1 người · 1 xe · MK khóa: 026710"
+    },
+    {
+      "id": "c_b11",
+      "name": "Trương Thị Hồng Thắm",
+      "phone": "0338610484",
+      "cccd": "082307008052",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2023-01-11",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Ap 4",
+      "note": "2 người · 2 xe · MK khóa: 024411"
+    },
+    {
+      "id": "c_b12",
+      "name": "Nguyễn Thị Ngọc Hân",
+      "phone": "0349556854",
+      "cccd": "086308005824",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2022-09-29",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Ấp An Hòa B, Bình Ninh, Tam Bình, Vĩnh Long",
+      "note": "1 người · 1 xe · MK khóa: 020912"
+    },
+    {
+      "id": "c_b13",
+      "name": "Võ Thị Bảo Trân",
+      "phone": "",
+      "cccd": "093305001387",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2021-04-11",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "",
+      "note": "2 người · 1 xe · MK khóa: 026413"
+    },
+    {
+      "id": "c_c1",
+      "name": "Ngô Trương Thiên Phúc",
+      "phone": "0358666841",
+      "cccd": "094095010306",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2022-03-24",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Số Nhà 81, Tỉnh Lộ 943, Ấp Thạnh Lợi, Thị trấn Mỹ Xuyên, Mỹ Xuyên, Sóc Trăng",
+      "note": "Anhome · 1 người · 1 xe · MK khóa: 036101"
+    },
+    {
+      "id": "c_c2",
+      "name": "Trần Thị Ngọc Bích",
+      "phone": "0788998503",
+      "cccd": "092305004935",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2021-05-08",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Ấp Định Mỹ, Định Môn, Thới Lai, Cần Thơ",
+      "note": "1 người · 1 xe · MK khóa: 032402"
+    },
+    {
+      "id": "c_c3",
+      "name": "Lê Gia Bảo",
+      "phone": "0358666841",
+      "cccd": "091205002481",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2022-03-24",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Tổ 17, Áp Ranh Hạt Binh Giang, Hòn Đất, Kiên Giang",
+      "note": "1 người · 1 xe · MK khóa: 037703"
+    },
+    {
+      "id": "c_c4",
+      "name": "Trần Nhựt Tính",
+      "phone": "0798014075",
+      "cccd": "087095013787",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "2021-08-12",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "ấp Mỹ Nam 1, Mỹ Quí, Tháp Mười, Đồng Tháp",
+      "note": "anhome · 1 người · 1 xe · MK khóa: 033204"
+    },
+    {
+      "id": "c_c5",
+      "name": "Võ Hoàng Vũ",
+      "phone": "0866639743",
+      "cccd": "087201010772",
+      "dob": "",
+      "gender": "Nam",
+      "issueDate": "",
+      "issuePlace": "",
+      "school": "",
+      "address": "",
+      "note": "anhome · 1 người · 1 xe · MK khóa: 039905"
+    },
+    {
+      "id": "c_c6",
+      "name": "Lê Khánh Y",
+      "phone": "0797558798",
+      "cccd": "093308007117",
+      "dob": "",
+      "gender": "Nữ",
+      "issueDate": "2023-03-28",
+      "issuePlace": "Cục QLHC về TTXH",
+      "school": "",
+      "address": "Trường khánh 2, long thạnh phụng hiệp, hậu giang",
+      "note": "2 người · 2 xe · MK khóa: 030606"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "room_a1",
+      "roomId": "a1",
+      "customerId": "c_a1",
+      "guestName": "Mai Xuân Đoài",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "monthlyPrice": "3000000",
+      "deposit": "3000000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a2",
+      "roomId": "a2",
+      "customerId": "c_a2",
+      "guestName": "Huỳnh Bảo Ngọc",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "monthlyPrice": "3300000",
+      "deposit": "3300000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a3",
+      "roomId": "a3",
+      "customerId": "c_a3",
+      "guestName": "Phạm Thị Ngọc Duy",
+      "startDate": "2026-07-01",
+      "endDate": "2027-07-01",
+      "monthlyPrice": "2500000",
+      "deposit": "2500000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a4",
+      "roomId": "a4",
+      "customerId": "c_a4",
+      "guestName": "Nguyễn Tuấn Huy",
+      "startDate": "2026-02-01",
+      "endDate": "2027-02-01",
+      "monthlyPrice": "2400000",
+      "deposit": "2400000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a5",
+      "roomId": "a5",
+      "customerId": "c_a5",
+      "guestName": "Phạm Hoàng Thiện",
+      "startDate": "2026-04-01",
+      "endDate": "2027-04-01",
+      "monthlyPrice": "2700000",
+      "deposit": "2700000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a6",
+      "roomId": "a6",
+      "customerId": "c_a6",
+      "guestName": "Võ Tuấn Khang",
+      "startDate": "2026-07-01",
+      "endDate": "2027-07-01",
+      "monthlyPrice": "3000000",
+      "deposit": "3000000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a7",
+      "roomId": "a7",
+      "customerId": "c_a7",
+      "guestName": "Kim Thạch Ánh Nguyệt",
+      "startDate": "2026-12-01",
+      "endDate": "2027-12-01",
+      "monthlyPrice": "2500000",
+      "deposit": "2500000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a8",
+      "roomId": "a8",
+      "customerId": "c_a8",
+      "guestName": "Nguyễn bích trâm",
+      "startDate": "2026-09-07",
+      "endDate": "2027-09-07",
+      "monthlyPrice": "2300000",
+      "deposit": "2300000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a9",
+      "roomId": "a9",
+      "customerId": "c_a9",
+      "guestName": "Lâm Ngọc Như",
+      "startDate": "2026-11-30",
+      "endDate": "2027-11-30",
+      "monthlyPrice": "2500000",
+      "deposit": "2500000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a10",
+      "roomId": "a10",
+      "customerId": "c_a10",
+      "guestName": "Lý Tuyết Anh",
+      "startDate": "2026-03-01",
+      "endDate": "2027-03-01",
+      "monthlyPrice": "2400000",
+      "deposit": "2400000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a11",
+      "roomId": "a11",
+      "customerId": "c_a11",
+      "guestName": "Nguyễn Thị Ngọc Trâm",
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "monthlyPrice": "2400000",
+      "deposit": "2400000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a12",
+      "roomId": "a12",
+      "customerId": "c_a12",
+      "guestName": "Triệu Thành Tâm",
+      "startDate": "2025-12-01",
+      "endDate": "2026-12-01",
+      "monthlyPrice": "2700000",
+      "deposit": "2700000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_a13",
+      "roomId": "a13",
+      "customerId": "c_a13",
+      "guestName": "Lê Kim Quyên",
+      "startDate": "2026-09-01",
+      "endDate": "2027-09-01",
+      "monthlyPrice": "2500000",
+      "deposit": "2500000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b1",
+      "roomId": "b1",
+      "customerId": "c_b1",
+      "guestName": "Nguyễn Duy Nhất",
+      "startDate": "2025-10-01",
+      "endDate": "2027-10-01",
+      "monthlyPrice": "3000000",
+      "deposit": "3000000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b3",
+      "roomId": "b3",
+      "customerId": "c_b3",
+      "guestName": "Trần hữu danh",
+      "startDate": "2025-10-01",
+      "endDate": "2027-10-01",
+      "monthlyPrice": "2500000",
+      "deposit": "2500000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b4",
+      "roomId": "b4",
+      "customerId": "c_b4",
+      "guestName": "Hà Khánh Băng",
+      "startDate": "2026-03-01",
+      "endDate": "2027-03-01",
+      "monthlyPrice": "2500000",
+      "deposit": "2300000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b5",
+      "roomId": "b5",
+      "customerId": "c_b5",
+      "guestName": "Huỳnh Khánh Băng",
+      "startDate": "2026-02-01",
+      "endDate": "2027-02-01",
+      "monthlyPrice": "2300000",
+      "deposit": "2300000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b6",
+      "roomId": "b6",
+      "customerId": "c_b6",
+      "guestName": "Hồ Hải Sơn",
+      "startDate": "2026-04-30",
+      "endDate": "2027-04-30",
+      "monthlyPrice": "2600000",
+      "deposit": "2600000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b7",
+      "roomId": "b7",
+      "customerId": "c_b7",
+      "guestName": "Lê Ngọc Trình",
+      "startDate": "2026-10-13",
+      "endDate": "2027-10-13",
+      "monthlyPrice": "3000000",
+      "deposit": "3000000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b8",
+      "roomId": "b8",
+      "customerId": "c_b8",
+      "guestName": "Phan Hiếu Thiên",
+      "startDate": "2026-12-05",
+      "endDate": "2027-12-05",
+      "monthlyPrice": "2900000",
+      "deposit": "1000000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b9",
+      "roomId": "b9",
+      "customerId": "c_b9",
+      "guestName": "Trương Nguyễn Công Minh",
+      "startDate": "2025-11-01",
+      "endDate": "2027-11-01",
+      "monthlyPrice": "2700000",
+      "deposit": "2700000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b10",
+      "roomId": "b10",
+      "customerId": "c_b10",
+      "guestName": "Trần Khánh Đăng",
+      "startDate": "2025-10-01",
+      "endDate": "2027-10-25",
+      "monthlyPrice": "2500000",
+      "deposit": "2500000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b11",
+      "roomId": "b11",
+      "customerId": "c_b11",
+      "guestName": "Trương thị hồng Thắm",
+      "startDate": "2026-04-09",
+      "endDate": "2027-04-09",
+      "monthlyPrice": "2400000",
+      "deposit": "2400000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b12",
+      "roomId": "b12",
+      "customerId": "c_b12",
+      "guestName": "Nguyễn Thị Ngọc Hân",
+      "startDate": "2026-12-05",
+      "endDate": "2027-12-05",
+      "monthlyPrice": "2700000",
+      "deposit": "2700000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_b13",
+      "roomId": "b13",
+      "customerId": "c_b13",
+      "guestName": "Võ Thị Bảo Trân",
+      "startDate": "2026-03-01",
+      "endDate": "2027-03-01",
+      "monthlyPrice": "2800000",
+      "deposit": "3000000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_c1",
+      "roomId": "c1",
+      "customerId": "c_c1",
+      "guestName": "Ngô Trương Thiên Phúc",
+      "startDate": "2026-11-02",
+      "endDate": "2027-11-02",
+      "monthlyPrice": "2500000",
+      "deposit": "2500000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_c2",
+      "roomId": "c2",
+      "customerId": "c_c2",
+      "guestName": "Trần Thị Ngọc Bích",
+      "startDate": "2026-11-25",
+      "endDate": "2027-11-25",
+      "monthlyPrice": "2500000",
+      "deposit": "2500000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_c3",
+      "roomId": "c3",
+      "customerId": "c_c3",
+      "guestName": "Lê Gia Bảo",
+      "startDate": "2026-11-02",
+      "endDate": "2027-11-02",
+      "monthlyPrice": "2200000",
+      "deposit": "2200000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_c4",
+      "roomId": "c4",
+      "customerId": "c_c4",
+      "guestName": "Trần Nhựt Tính",
+      "startDate": "2026-06-01",
+      "endDate": "2027-06-01",
+      "monthlyPrice": "2400000",
+      "deposit": "2400000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_c5",
+      "roomId": "c5",
+      "customerId": "c_c5",
+      "guestName": "Võ Hoàng Vũ",
+      "startDate": "2025-09-27",
+      "endDate": "2026-09-27",
+      "monthlyPrice": "2200000",
+      "deposit": "2000000",
+      "status": "staying",
+      "note": ""
+    },
+    {
+      "id": "room_c6",
+      "roomId": "c6",
+      "customerId": "c_c6",
+      "guestName": "Lê Khánh Y",
+      "startDate": "2026-08-01",
+      "endDate": "2027-08-01",
+      "monthlyPrice": "3000000",
+      "deposit": "3000000",
+      "status": "staying",
+      "note": ""
+    }
+  ],
+  "settings": {
+    "electricPrice": "4000",
+    "waterPrice": "12000",
+    "gasUrl": "",
+    "prorateBasis": "30",
+    "autoProrateInvoice": true
+  },
+  "utilities": {
+    "a1": {
+      "1": {
+        "e": "13",
+        "w": "3"
+      },
+      "2": {
+        "e": "13",
+        "w": "3"
+      },
+      "3": {
+        "e": "13",
+        "w": "3"
+      },
+      "4": {
+        "e": "13",
+        "w": "3"
+      },
+      "5": {
+        "e": "13",
+        "w": "3"
+      },
+      "6": {
+        "e": "14",
+        "w": "4"
+      },
+      "7": {
+        "e": "285",
+        "w": "18"
+      },
+      "8": {
+        "e": "290",
+        "w": "18"
+      },
+      "9": {
+        "e": "463",
+        "w": "32"
+      },
+      "10": {
+        "e": "636",
+        "w": "43"
+      },
+      "11": {
+        "e": "862",
+        "w": "56"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a2": {
+      "1": {
+        "e": "208",
+        "w": "7"
+      },
+      "2": {
+        "e": "212",
+        "w": "8"
+      },
+      "3": {
+        "e": "212",
+        "w": "8"
+      },
+      "4": {
+        "e": "213",
+        "w": "9"
+      },
+      "5": {
+        "e": "367",
+        "w": "9"
+      },
+      "6": {
+        "e": "367",
+        "w": "9"
+      },
+      "7": {
+        "e": "367",
+        "w": "9"
+      },
+      "8": {
+        "e": "369",
+        "w": "9"
+      },
+      "9": {
+        "e": "559",
+        "w": "13"
+      },
+      "10": {
+        "e": "821",
+        "w": "19"
+      },
+      "11": {
+        "e": "1073",
+        "w": "25"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a3": {
+      "1": {
+        "e": "854",
+        "w": "17"
+      },
+      "2": {
+        "e": "942",
+        "w": "17"
+      },
+      "3": {
+        "e": "969",
+        "w": "18"
+      },
+      "4": {
+        "e": "969",
+        "w": "18"
+      },
+      "5": {
+        "e": "1039",
+        "w": "19"
+      },
+      "6": {
+        "e": "1343",
+        "w": "22"
+      },
+      "7": {
+        "e": "1622",
+        "w": "25"
+      },
+      "8": {
+        "e": "1814",
+        "w": "27"
+      },
+      "9": {
+        "e": "1890",
+        "w": "28"
+      },
+      "10": {
+        "e": "2060",
+        "w": "30"
+      },
+      "11": {
+        "e": "2236",
+        "w": "33"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a4": {
+      "1": {
+        "e": "52",
+        "w": "2"
+      },
+      "2": {
+        "e": "193",
+        "w": "7"
+      },
+      "3": {
+        "e": "374",
+        "w": "14"
+      },
+      "4": {
+        "e": "709",
+        "w": "37"
+      },
+      "5": {
+        "e": "925",
+        "w": "54"
+      },
+      "6": {
+        "e": "1198",
+        "w": "65"
+      },
+      "7": {
+        "e": "1575",
+        "w": "75"
+      },
+      "8": {
+        "e": "1793",
+        "w": "81"
+      },
+      "9": {
+        "e": "1974",
+        "w": "122"
+      },
+      "10": {
+        "e": "2081",
+        "w": "142"
+      },
+      "11": {
+        "e": "2220",
+        "w": "146"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a5": {
+      "1": {
+        "e": "90",
+        "w": "9"
+      },
+      "2": {
+        "e": "122",
+        "w": "12"
+      },
+      "3": {
+        "e": "123",
+        "w": "12"
+      },
+      "4": {
+        "e": "123",
+        "w": "12"
+      },
+      "5": {
+        "e": "123",
+        "w": "12"
+      },
+      "6": {
+        "e": "123",
+        "w": "12"
+      },
+      "7": {
+        "e": "123",
+        "w": "12"
+      },
+      "8": {
+        "e": "255",
+        "w": "14"
+      },
+      "9": {
+        "e": "390",
+        "w": "18"
+      },
+      "10": {
+        "e": "510",
+        "w": "21"
+      },
+      "11": {
+        "e": "651",
+        "w": "32"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a6": {
+      "1": {
+        "e": "284",
+        "w": "10"
+      },
+      "2": {
+        "e": "286",
+        "w": "10"
+      },
+      "3": {
+        "e": "286",
+        "w": "10"
+      },
+      "4": {
+        "e": "360",
+        "w": "12"
+      },
+      "5": {
+        "e": "410",
+        "w": "13"
+      },
+      "6": {
+        "e": "451",
+        "w": "14"
+      },
+      "7": {
+        "e": "640",
+        "w": "18"
+      },
+      "8": {
+        "e": "813",
+        "w": "23"
+      },
+      "9": {
+        "e": "956",
+        "w": "27"
+      },
+      "10": {
+        "e": "1101",
+        "w": "30"
+      },
+      "11": {
+        "e": "1259",
+        "w": "34"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a7": {
+      "1": {
+        "e": "796",
+        "w": "39"
+      },
+      "2": {
+        "e": "1013",
+        "w": "48"
+      },
+      "3": {
+        "e": "1185",
+        "w": "53"
+      },
+      "4": {
+        "e": "1185",
+        "w": "58"
+      },
+      "5": {
+        "e": "1271",
+        "w": "75"
+      },
+      "6": {
+        "e": "1338",
+        "w": "76"
+      },
+      "7": {
+        "e": "1549",
+        "w": "79"
+      },
+      "8": {
+        "e": "1692",
+        "w": "81"
+      },
+      "9": {
+        "e": "1826",
+        "w": "83"
+      },
+      "10": {
+        "e": "2018",
+        "w": "86"
+      },
+      "11": {
+        "e": "2133",
+        "w": "88"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a8": {
+      "1": {
+        "e": "349",
+        "w": "13"
+      },
+      "2": {
+        "e": "431",
+        "w": "15"
+      },
+      "3": {
+        "e": "540",
+        "w": "18"
+      },
+      "4": {
+        "e": "685",
+        "w": "20"
+      },
+      "5": {
+        "e": "859",
+        "w": "24"
+      },
+      "6": {
+        "e": "859",
+        "w": "24"
+      },
+      "7": {
+        "e": "860",
+        "w": "24"
+      },
+      "8": {
+        "e": "905",
+        "w": "25"
+      },
+      "9": {
+        "e": "972",
+        "w": "27"
+      },
+      "10": {
+        "e": "1096",
+        "w": "30"
+      },
+      "11": {
+        "e": "1231",
+        "w": "33"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a9": {
+      "1": {
+        "e": "614",
+        "w": "27"
+      },
+      "2": {
+        "e": "749",
+        "w": "31"
+      },
+      "3": {
+        "e": "945",
+        "w": "37"
+      },
+      "4": {
+        "e": "1128",
+        "w": "39"
+      },
+      "5": {
+        "e": "1310",
+        "w": "42"
+      },
+      "6": {
+        "e": "1529",
+        "w": "47"
+      },
+      "7": {
+        "e": "1766",
+        "w": "51"
+      },
+      "8": {
+        "e": "1839",
+        "w": "53"
+      },
+      "9": {
+        "e": "1947",
+        "w": "56"
+      },
+      "10": {
+        "e": "2094",
+        "w": "59"
+      },
+      "11": {
+        "e": "2192",
+        "w": "62"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a10": {
+      "1": {
+        "e": "2",
+        "w": "0"
+      },
+      "2": {
+        "e": "9",
+        "w": "0"
+      },
+      "3": {
+        "e": "209",
+        "w": "3"
+      },
+      "4": {
+        "e": "501",
+        "w": "7"
+      },
+      "5": {
+        "e": "674",
+        "w": "13"
+      },
+      "6": {
+        "e": "875",
+        "w": "16"
+      },
+      "7": {
+        "e": "1043",
+        "w": "21"
+      },
+      "8": {
+        "e": "1188",
+        "w": "23"
+      },
+      "9": {
+        "e": "1450",
+        "w": "28"
+      },
+      "10": {
+        "e": "1779",
+        "w": "33"
+      },
+      "11": {
+        "e": "2089",
+        "w": "37"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a11": {
+      "1": {
+        "e": "22",
+        "w": "5"
+      },
+      "2": {
+        "e": "124",
+        "w": "12"
+      },
+      "3": {
+        "e": "248",
+        "w": "16"
+      },
+      "4": {
+        "e": "464",
+        "w": "21"
+      },
+      "5": {
+        "e": "629",
+        "w": "24"
+      },
+      "6": {
+        "e": "815",
+        "w": "30"
+      },
+      "7": {
+        "e": "1070",
+        "w": "36"
+      },
+      "8": {
+        "e": "1291",
+        "w": "43"
+      },
+      "9": {
+        "e": "1506",
+        "w": "49"
+      },
+      "10": {
+        "e": "1697",
+        "w": "55"
+      },
+      "11": {
+        "e": "1955",
+        "w": "63"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a12": {
+      "1": {
+        "e": "418",
+        "w": "13"
+      },
+      "2": {
+        "e": "573",
+        "w": "25"
+      },
+      "3": {
+        "e": "716",
+        "w": "37"
+      },
+      "4": {
+        "e": "996",
+        "w": "43"
+      },
+      "5": {
+        "e": "1191",
+        "w": "46"
+      },
+      "6": {
+        "e": "1439",
+        "w": "52"
+      },
+      "7": {
+        "e": "1736",
+        "w": "58"
+      },
+      "8": {
+        "e": "1966",
+        "w": "63"
+      },
+      "9": {
+        "e": "2202",
+        "w": "69"
+      },
+      "10": {
+        "e": "2454",
+        "w": "75"
+      },
+      "11": {
+        "e": "2770",
+        "w": "81"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "a13": {
+      "1": {
+        "e": "321",
+        "w": "16"
+      },
+      "2": {
+        "e": "379",
+        "w": "21"
+      },
+      "3": {
+        "e": "574",
+        "w": "26"
+      },
+      "4": {
+        "e": "889",
+        "w": "31"
+      },
+      "5": {
+        "e": "1129",
+        "w": "34"
+      },
+      "6": {
+        "e": "1280",
+        "w": "36"
+      },
+      "7": {
+        "e": "1355",
+        "w": "38"
+      },
+      "8": {
+        "e": "1363",
+        "w": "38"
+      },
+      "9": {
+        "e": "1447",
+        "w": "39"
+      },
+      "10": {
+        "e": "1526",
+        "w": "41"
+      },
+      "11": {
+        "e": "1617",
+        "w": "43"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b1": {
+      "1": {
+        "e": "630",
+        "w": "13"
+      },
+      "2": {
+        "e": "773",
+        "w": "18"
+      },
+      "3": {
+        "e": "919",
+        "w": "26"
+      },
+      "4": {
+        "e": "1206",
+        "w": "34"
+      },
+      "5": {
+        "e": "1376",
+        "w": "37"
+      },
+      "6": {
+        "e": "1575",
+        "w": "42"
+      },
+      "7": {
+        "e": "1666",
+        "w": "43"
+      },
+      "8": {
+        "e": "1823",
+        "w": "47"
+      },
+      "9": {
+        "e": "2006",
+        "w": "50"
+      },
+      "10": {
+        "e": "2240",
+        "w": "54"
+      },
+      "11": {
+        "e": "2508",
+        "w": "58"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b2": {
+      "1": {
+        "e": "500",
+        "w": "41"
+      },
+      "2": {
+        "e": "750",
+        "w": "57"
+      },
+      "3": {
+        "e": "959",
+        "w": "68"
+      },
+      "4": {
+        "e": "1349",
+        "w": "85"
+      },
+      "5": {
+        "e": "1546",
+        "w": "102"
+      },
+      "6": {
+        "e": "1904",
+        "w": "112"
+      },
+      "7": {
+        "e": "2220",
+        "w": "120"
+      },
+      "8": {
+        "e": "2462",
+        "w": "128"
+      },
+      "9": {
+        "e": "2703",
+        "w": "137"
+      },
+      "10": {
+        "e": "2938",
+        "w": "146"
+      },
+      "11": {
+        "e": "3278",
+        "w": "154"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b3": {
+      "1": {
+        "e": "864",
+        "w": "37"
+      },
+      "2": {
+        "e": "1004",
+        "w": "42"
+      },
+      "3": {
+        "e": "1263",
+        "w": "50"
+      },
+      "4": {
+        "e": "1808",
+        "w": "62"
+      },
+      "5": {
+        "e": "2165",
+        "w": "67"
+      },
+      "6": {
+        "e": "2566",
+        "w": "77"
+      },
+      "7": {
+        "e": "2913",
+        "w": "84"
+      },
+      "8": {
+        "e": "3224",
+        "w": "93"
+      },
+      "9": {
+        "e": "3534",
+        "w": "103"
+      },
+      "10": {
+        "e": "3887",
+        "w": "120"
+      },
+      "11": {
+        "e": "4323",
+        "w": "130"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b4": {
+      "1": {
+        "e": "0",
+        "w": "0"
+      },
+      "2": {
+        "e": "0",
+        "w": "0"
+      },
+      "3": {
+        "e": "151",
+        "w": "2"
+      },
+      "4": {
+        "e": "437",
+        "w": "5"
+      },
+      "5": {
+        "e": "555",
+        "w": "7"
+      },
+      "6": {
+        "e": "822",
+        "w": "13"
+      },
+      "7": {
+        "e": "1069",
+        "w": "18"
+      },
+      "8": {
+        "e": "1229",
+        "w": "21"
+      },
+      "9": {
+        "e": "1469",
+        "w": "25"
+      },
+      "10": {
+        "e": "1827",
+        "w": "33"
+      },
+      "11": {
+        "e": "2246",
+        "w": "40"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b5": {
+      "1": {
+        "e": "319",
+        "w": "14"
+      },
+      "2": {
+        "e": "366",
+        "w": "15"
+      },
+      "3": {
+        "e": "479",
+        "w": "18"
+      },
+      "4": {
+        "e": "769",
+        "w": "26"
+      },
+      "5": {
+        "e": "893",
+        "w": "29"
+      },
+      "6": {
+        "e": "1133",
+        "w": "38"
+      },
+      "7": {
+        "e": "1364",
+        "w": "44"
+      },
+      "8": {
+        "e": "1581",
+        "w": "50"
+      },
+      "9": {
+        "e": "1769",
+        "w": "56"
+      },
+      "10": {
+        "e": "1965",
+        "w": "63"
+      },
+      "11": {
+        "e": "2238",
+        "w": "73"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b6": {
+      "1": {
+        "e": "111",
+        "w": "22"
+      },
+      "2": {
+        "e": "231",
+        "w": "32"
+      },
+      "3": {
+        "e": "360",
+        "w": "38"
+      },
+      "4": {
+        "e": "368",
+        "w": "40"
+      },
+      "5": {
+        "e": "450",
+        "w": "48"
+      },
+      "6": {
+        "e": "581",
+        "w": "53"
+      },
+      "7": {
+        "e": "734",
+        "w": "59"
+      },
+      "8": {
+        "e": "846",
+        "w": "63"
+      },
+      "9": {
+        "e": "989",
+        "w": "68"
+      },
+      "10": {
+        "e": "1112",
+        "w": "73"
+      },
+      "11": {
+        "e": "1258",
+        "w": "78"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b7": {
+      "1": {
+        "e": "112",
+        "w": "7"
+      },
+      "2": {
+        "e": "174",
+        "w": "7"
+      },
+      "3": {
+        "e": "261",
+        "w": "8"
+      },
+      "4": {
+        "e": "335",
+        "w": "16"
+      },
+      "5": {
+        "e": "496",
+        "w": "20"
+      },
+      "6": {
+        "e": "669",
+        "w": "23"
+      },
+      "7": {
+        "e": "841",
+        "w": "27"
+      },
+      "8": {
+        "e": "997",
+        "w": "31"
+      },
+      "9": {
+        "e": "1254",
+        "w": "44"
+      },
+      "10": {
+        "e": "1280",
+        "w": "44"
+      },
+      "11": {
+        "e": "1369",
+        "w": "46"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b8": {
+      "1": {
+        "e": "742",
+        "w": "32"
+      },
+      "2": {
+        "e": "829",
+        "w": "40"
+      },
+      "3": {
+        "e": "901",
+        "w": "42"
+      },
+      "4": {
+        "e": "1225",
+        "w": "50"
+      },
+      "5": {
+        "e": "1439",
+        "w": "59"
+      },
+      "6": {
+        "e": "1769",
+        "w": "71"
+      },
+      "7": {
+        "e": "2106",
+        "w": "82"
+      },
+      "8": {
+        "e": "2333",
+        "w": "90"
+      },
+      "9": {
+        "e": "2646",
+        "w": "100"
+      },
+      "10": {
+        "e": "2992",
+        "w": "113"
+      },
+      "11": {
+        "e": "3290",
+        "w": "126"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b9": {
+      "1": {
+        "e": "204",
+        "w": "11"
+      },
+      "2": {
+        "e": "342",
+        "w": "14"
+      },
+      "3": {
+        "e": "461",
+        "w": "16"
+      },
+      "4": {
+        "e": "670",
+        "w": "19"
+      },
+      "5": {
+        "e": "969",
+        "w": "22"
+      },
+      "6": {
+        "e": "1226",
+        "w": "28"
+      },
+      "7": {
+        "e": "1227",
+        "w": "28"
+      },
+      "8": {
+        "e": "1252",
+        "w": "32"
+      },
+      "9": {
+        "e": "1375",
+        "w": "60"
+      },
+      "10": {
+        "e": "1486",
+        "w": "71"
+      },
+      "11": {
+        "e": "1621",
+        "w": "5"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b10": {
+      "1": {
+        "e": "401",
+        "w": "5"
+      },
+      "2": {
+        "e": "507",
+        "w": "6"
+      },
+      "3": {
+        "e": "630",
+        "w": "7"
+      },
+      "4": {
+        "e": "896",
+        "w": "11"
+      },
+      "5": {
+        "e": "1085",
+        "w": "12"
+      },
+      "6": {
+        "e": "1200",
+        "w": "13"
+      },
+      "7": {
+        "e": "1294",
+        "w": "14"
+      },
+      "8": {
+        "e": "1343",
+        "w": "15"
+      },
+      "9": {
+        "e": "1354",
+        "w": "15"
+      },
+      "10": {
+        "e": "1359",
+        "w": "16"
+      },
+      "11": {
+        "e": "1359",
+        "w": "16"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b11": {
+      "1": {
+        "e": "553",
+        "w": "22"
+      },
+      "2": {
+        "e": "688",
+        "w": "27"
+      },
+      "3": {
+        "e": "759",
+        "w": "29"
+      },
+      "4": {
+        "e": "969",
+        "w": "32"
+      },
+      "5": {
+        "e": "1200",
+        "w": "35"
+      },
+      "6": {
+        "e": "1526",
+        "w": "39"
+      },
+      "7": {
+        "e": "1692",
+        "w": "41"
+      },
+      "8": {
+        "e": "1862",
+        "w": "43"
+      },
+      "9": {
+        "e": "2090",
+        "w": "47"
+      },
+      "10": {
+        "e": "2390",
+        "w": "54"
+      },
+      "11": {
+        "e": "2676",
+        "w": "59"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b12": {
+      "1": {
+        "e": "256",
+        "w": "16"
+      },
+      "2": {
+        "e": "257",
+        "w": "16"
+      },
+      "3": {
+        "e": "257",
+        "w": "16"
+      },
+      "4": {
+        "e": "258",
+        "w": "16"
+      },
+      "5": {
+        "e": "377",
+        "w": "27"
+      },
+      "6": {
+        "e": "790",
+        "w": "56"
+      },
+      "7": {
+        "e": "1030",
+        "w": "62"
+      },
+      "8": {
+        "e": "1113",
+        "w": "64"
+      },
+      "9": {
+        "e": "1314",
+        "w": "70"
+      },
+      "10": {
+        "e": "1544",
+        "w": "76"
+      },
+      "11": {
+        "e": "1731",
+        "w": "82"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "b13": {
+      "1": {
+        "e": "618",
+        "w": "17"
+      },
+      "2": {
+        "e": "798",
+        "w": "21"
+      },
+      "3": {
+        "e": "955",
+        "w": "24"
+      },
+      "4": {
+        "e": "1244",
+        "w": "29"
+      },
+      "5": {
+        "e": "1359",
+        "w": "30"
+      },
+      "6": {
+        "e": "1523",
+        "w": "32"
+      },
+      "7": {
+        "e": "1612",
+        "w": "33"
+      },
+      "8": {
+        "e": "1715",
+        "w": "34"
+      },
+      "9": {
+        "e": "1837",
+        "w": "37"
+      },
+      "10": {
+        "e": "1961",
+        "w": "40"
+      },
+      "11": {
+        "e": "2166",
+        "w": "44"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "c1": {
+      "1": {
+        "e": "342",
+        "w": "11"
+      },
+      "2": {
+        "e": "417",
+        "w": "13"
+      },
+      "3": {
+        "e": "483",
+        "w": "15"
+      },
+      "4": {
+        "e": "523",
+        "w": "15"
+      },
+      "5": {
+        "e": "751",
+        "w": "19"
+      },
+      "6": {
+        "e": "772",
+        "w": "20"
+      },
+      "7": {
+        "e": "875",
+        "w": "22"
+      },
+      "8": {
+        "e": "959",
+        "w": "25"
+      },
+      "9": {
+        "e": "1037",
+        "w": "27"
+      },
+      "10": {
+        "e": "1193",
+        "w": "30"
+      },
+      "11": {
+        "e": "1298",
+        "w": "31"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "c2": {
+      "1": {
+        "e": "490",
+        "w": "18"
+      },
+      "2": {
+        "e": "554",
+        "w": "20"
+      },
+      "3": {
+        "e": "704",
+        "w": "24"
+      },
+      "4": {
+        "e": "884",
+        "w": "36"
+      },
+      "5": {
+        "e": "971",
+        "w": "38"
+      },
+      "6": {
+        "e": "1028",
+        "w": "40"
+      },
+      "7": {
+        "e": "1100",
+        "w": "41"
+      },
+      "8": {
+        "e": "1156",
+        "w": "43"
+      },
+      "9": {
+        "e": "1229",
+        "w": "46"
+      },
+      "10": {
+        "e": "1366",
+        "w": "54"
+      },
+      "11": {
+        "e": "1407",
+        "w": "60"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "c3": {
+      "1": {
+        "e": "455",
+        "w": "19"
+      },
+      "2": {
+        "e": "560",
+        "w": "23"
+      },
+      "3": {
+        "e": "702",
+        "w": "29"
+      },
+      "4": {
+        "e": "1006",
+        "w": "37"
+      },
+      "5": {
+        "e": "1160",
+        "w": "40"
+      },
+      "6": {
+        "e": "1347",
+        "w": "46"
+      },
+      "7": {
+        "e": "1529",
+        "w": "52"
+      },
+      "8": {
+        "e": "1739",
+        "w": "58"
+      },
+      "9": {
+        "e": "1954",
+        "w": "65"
+      },
+      "10": {
+        "e": "2118",
+        "w": "70"
+      },
+      "11": {
+        "e": "2372",
+        "w": "77"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "c4": {
+      "1": {
+        "e": "453",
+        "w": "12"
+      },
+      "2": {
+        "e": "508",
+        "w": "17"
+      },
+      "3": {
+        "e": "629",
+        "w": "18"
+      },
+      "4": {
+        "e": "776",
+        "w": "21"
+      },
+      "5": {
+        "e": "966",
+        "w": "22"
+      },
+      "6": {
+        "e": "1092",
+        "w": "24"
+      },
+      "7": {
+        "e": "1250",
+        "w": "28"
+      },
+      "8": {
+        "e": "1301",
+        "w": "31"
+      },
+      "9": {
+        "e": "1355",
+        "w": "34"
+      },
+      "10": {
+        "e": "1412",
+        "w": "37"
+      },
+      "11": {
+        "e": "1482",
+        "w": "41"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "c5": {
+      "1": {
+        "e": "407",
+        "w": "8"
+      },
+      "2": {
+        "e": "495",
+        "w": "10"
+      },
+      "3": {
+        "e": "645",
+        "w": "12"
+      },
+      "4": {
+        "e": "887",
+        "w": "15"
+      },
+      "5": {
+        "e": "1029",
+        "w": "16"
+      },
+      "6": {
+        "e": "1200",
+        "w": "18"
+      },
+      "7": {
+        "e": "1377",
+        "w": "20"
+      },
+      "8": {
+        "e": "1552",
+        "w": "22"
+      },
+      "9": {
+        "e": "1735",
+        "w": "28"
+      },
+      "10": {
+        "e": "1933",
+        "w": "39"
+      },
+      "11": {
+        "e": "2143",
+        "w": "44"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "c6": {
+      "1": {
+        "e": "51",
+        "w": "1"
+      },
+      "2": {
+        "e": "63",
+        "w": "1"
+      },
+      "3": {
+        "e": "72",
+        "w": "1"
+      },
+      "4": {
+        "e": "84",
+        "w": "1"
+      },
+      "5": {
+        "e": "91",
+        "w": "1"
+      },
+      "6": {
+        "e": "102",
+        "w": "1"
+      },
+      "7": {
+        "e": "114",
+        "w": "1"
+      },
+      "8": {
+        "e": "166",
+        "w": "1"
+      },
+      "9": {
+        "e": "283",
+        "w": "4"
+      },
+      "10": {
+        "e": "408",
+        "w": "9"
+      },
+      "11": {
+        "e": "605",
+        "w": "15"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    },
+    "ql": {
+      "1": {
+        "e": "616",
+        "w": "0"
+      },
+      "2": {
+        "e": "616",
+        "w": "73"
+      },
+      "3": {
+        "e": "616",
+        "w": "73"
+      },
+      "4": {
+        "e": "622",
+        "w": "73"
+      },
+      "5": {
+        "e": "622",
+        "w": "73"
+      },
+      "6": {
+        "e": "623",
+        "w": "73"
+      },
+      "7": {
+        "e": "623",
+        "w": "73"
+      },
+      "8": {
+        "e": "623",
+        "w": "73"
+      },
+      "9": {
+        "e": "623",
+        "w": "73"
+      },
+      "10": {
+        "e": "623",
+        "w": "73"
+      },
+      "11": {
+        "e": "623",
+        "w": "73"
+      },
+      "12": {
+        "e": "",
+        "w": ""
+      }
+    }
+  },
+  "stateBills": {
+    "1": {
+      "e": "6870000",
+      "w": "1221000"
+    },
+    "2": {
+      "e": "9037634",
+      "w": "1588000"
+    },
+    "3": {
+      "e": "16128000",
+      "w": "1191000"
+    },
+    "4": {
+      "e": "19291414",
+      "w": "1250000"
+    },
+    "5": {
+      "e": "25232000",
+      "w": "1540000"
+    },
+    "6": {
+      "e": "21081000",
+      "w": "1896000"
+    },
+    "7": {
+      "e": "18682000",
+      "w": "1101000"
+    },
+    "8": {
+      "e": "16705000",
+      "w": "1241000"
+    },
+    "9": {
+      "e": "20177035",
+      "w": "1529000"
+    },
+    "10": {
+      "e": "22202000",
+      "w": "2313000"
+    },
+    "11": {
+      "e": "22635000",
+      "w": "1757000"
+    },
+    "12": {
+      "e": "",
+      "w": ""
+    }
+  },
+  "payments": {},
+  "financeExpenses": [],
+  "financeRecurringIncomes": [],
+  "financeRecurringExpenses": [
+    {
+      "id": "rec_rac",
+      "desc": "Tiền rác hàng tháng",
+      "amount": "200000",
+      "active": true
+    }
+  ],
+  "tasks": [],
+  "invoiceTemplates": [],
+  "activeInvoiceTemplateId": "default"
+}
